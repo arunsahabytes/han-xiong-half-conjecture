@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the paper as below."
+title: "Proof of the Han-Xiong 1/2-Conjecture for Fractional Gaussian Binomial Coefficients: paper and verification code"
+type: software
+authors:
+  - family-names: Saha
+    given-names: Arun
+    orcid: "https://orcid.org/0009-0005-2346-4371"
+repository-code: "https://github.com/arunsahabytes/han-xiong-half-conjecture"
+license: MIT
+date-released: 2026-11-29
+keywords:
+  - q-binomial coefficients
+  - integer trace
+  - Han-Xiong conjecture
+  - partitions
+  - combinatorics
+preferred-citation:
+  type: article
+  status: preprint
+  title: "Proof of the Han-Xiong 1/2-Conjecture for Fractional Gaussian Binomial Coefficients"
+  authors:
+    - family-names: Saha
+      given-names: Arun
+      orcid: "https://orcid.org/0009-0005-2346-4371"
+  year: 2026
+  month: 11
+  publisher:
+    name: Zenodo
+  doi: "10.5281/zenodo.24636345"
+  url: "https://doi.org/10.5281/zenodo.24636345"

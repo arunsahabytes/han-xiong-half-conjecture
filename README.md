@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24636345.svg)](https://doi.org/10.5281/zenodo.24636345)
+
 # Proof of the Han–Xiong 1/2-conjecture for fractional Gaussian binomial coefficients
 
 Paper and verification code proving the **1/2-Conjecture** of Guo-Niu Han and Huan Xiong ([arXiv:2606.01919](https://arxiv.org/abs/2606.01919), Conjecture 2.2).
@@ -10,7 +12,7 @@ Paper and verification code proving the **1/2-Conjecture** of Guo-Niu Han and Hu
 
 **How.** Each negative term is paired with its two neighbouring 1/2-trace terms using half weights. A short proof of q-binomial monotonicity splits the problem into three regimes. In the largest regime, k drops out completely; the remaining series is handled by elementary partition bounds, exact rational Bernstein certificates for s ≥ 350, and an exact integer check for the finitely many even s ≤ 348.
 
-- Paper: [`han_xiong_half_conjecture.pdf`](han_xiong_half_conjecture.pdf) (LaTeX source alongside), 7 pages.
+- Paper: [`han_xiong_half_conjecture.pdf`](han_xiong_half_conjecture.pdf) (LaTeX source alongside), 7 pages. Preprint on Zenodo: [doi:10.5281/zenodo.24636345](https://doi.org/10.5281/zenodo.24636345)
 - Author: Arun Saha, independent researcher. ORCID: [0009-0005-2346-4371](https://orcid.org/0009-0005-2346-4371)
 
 ## Verification code

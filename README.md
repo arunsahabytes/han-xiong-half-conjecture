@@ -1,5 +1,7 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24636345.svg)](https://doi.org/10.5281/zenodo.24636345)
 
+> **This repository is archived (read-only) and kept so existing links keep working. This result and all my other results are now collected in [math-research](https://github.com/arunsahabytes/math-research/tree/main/han-xiong-half-conjecture).**
+
 # Proof of the Han–Xiong 1/2-conjecture for fractional Gaussian binomial coefficients
 
 Paper and verification code proving the **1/2-Conjecture** of Guo-Niu Han and Huan Xiong ([arXiv:2606.01919](https://arxiv.org/abs/2606.01919), Conjecture 2.2).
